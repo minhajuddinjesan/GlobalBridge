@@ -6,7 +6,7 @@ Made for the Intercultural Communication group assignment, Part 2 (digital produ
 
 ## Files
 
-- `index.html`: all content
+- `index.html`: all content (welcome, 8 Culture Map scales, our team experience, daily life)
 - `style.css`: all styling
 
 ## View it
