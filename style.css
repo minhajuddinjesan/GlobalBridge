@@ -136,3 +136,7 @@ footer a{color:#fff}
 .sc .st{background:var(--soft);border-radius:12px;padding:12px 14px;margin:14px 0 12px;font-style:italic}
 .sc .ends{margin-bottom:4px}
 .meet h2{font-size:30px}
+.ex2 h3{font-size:20px;margin-bottom:8px}
+.ex2 .pill{display:inline-block;background:var(--deep);color:#fff;border-radius:99px;padding:3px 12px;font-size:14px;font-weight:600}
+.ex2 dt{font-weight:700;margin-top:12px}.ex2 dd{margin:0}
+.ex2 dd:last-child{color:var(--red);font-weight:600}
